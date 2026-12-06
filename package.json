@@ -1,0 +1,33 @@
+{
+  "name": "google-workspace-mcp",
+  "version": "1.0.0",
+  "description": "Local Model Context Protocol (MCP) server for Gmail and Google Docs",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "bin": {
+    "google-workspace-mcp": "dist/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/index.js",
+    "auth": "tsx scripts/authorize.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "dotenv": "^16.4.7",
+    "googleapis": "^144.0.0",
+    "open": "^10.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
